@@ -155,35 +155,35 @@ Tous les endpoints ont été testés via Swagger UI. Voici les résultats obtenu
 ###  POST /api/students — Ajouter un étudiant
 > Réponse **201 Created** avec l'objet étudiant et son `id` généré automatiquement.
 
-![POST](tp8-post.PNG)
+![POST](les-interfaces/tp8-post.PNG)
 
 ---
 
 ###  GET /api/students/{id} — Rechercher par ID
 > Réponse **200 OK** avec les détails de l'étudiant correspondant à l'identifiant.
 
-![GET by ID](tp8-get.PNG)
+![GET by ID](les-interfaces/tp8-get.PNG)
 
 ---
 
 ###  PUT /api/students/{id} — Modifier un étudiant
 > Réponse **200 OK** avec les données mises à jour de l'étudiant.
 
-![PUT](tp8-put.PNG)
+![PUT](les-interfaces/tp8-put.PNG)
 
 ---
 
 ###  DELETE /api/students/{id} — Supprimer un étudiant
 > Réponse **204 No Content** — suppression réussie, aucun corps dans la réponse.
 
-![DELETE](tp8-delete.PNG)
+![DELETE](les-interfaces/tp8-delete.PNG)
 
 ---
 
 ###  GET /api/students/{id} après suppression — Vérification 404
 > Réponse **404 Not Found** avec message d'erreur personnalisé : *"Étudiant introuvable avec l'id : 1"*.
 
-![GET après DELETE](tp8-get-apres-delete.PNG)
+![GET après DELETE](les-interfaces/tp8-get-apres-delete.PNG)
 
 ---
 
